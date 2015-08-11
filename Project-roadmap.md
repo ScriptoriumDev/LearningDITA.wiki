@@ -5,6 +5,8 @@ Here are the plans for additional courses. If you would like to contribute to on
 # Authoring in DITA
 Includes topics such as best practices for creating topics, authoring different types of topics, and general structured authoring concepts.
 
+Scriptorium is working on this now. Stay tuned for new developments!
+
 # Publishing DITA content
 How to go from DITA to PDF, HTML, and more. Reltables and book maps.
 
