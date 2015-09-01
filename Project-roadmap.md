@@ -17,6 +17,7 @@ Conditional content, conrefs, keys, and maps. Authoring for reuse.
 
 # What's new in DITA 1.3
 scoped keys, branch filtering, and more
+In progress: Keith Shengili-Roberts of IXIASOFT is working on this.
 
 # Learning content in DITA
 DITA learning specialization, how to create learning content and assessments
