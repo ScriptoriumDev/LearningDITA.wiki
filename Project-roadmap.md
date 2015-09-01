@@ -15,6 +15,8 @@ How to go from DITA to PDF, HTML, and more. Reltables and book maps.
 # Reuse
 Conditional content, conrefs, keys, and maps. Authoring for reuse.
 
+easyDITA will contribute the foundation for the keys section.
+
 # What's new in DITA 1.3
 scoped keys, branch filtering, and more
 In progress: Keith Shengili-Roberts of IXIASOFT is working on this.
