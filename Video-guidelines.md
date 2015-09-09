@@ -20,4 +20,4 @@ We recommend using a screen capture program that allows you to edit your videos 
 
 # Post-production
 * Post each video to YouTube.
-* Using the <xref> element, add the video link to your lesson file directly before the relevant information.
+* Add the video link to your lesson file directly before the relevant information.
