@@ -1,0 +1,1 @@
+The project contains a docs folder, which provides guidelines on how to author and organize content. You can also use the existing course 1 and course 2 folders as examples to follow.
