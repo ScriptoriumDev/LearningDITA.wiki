@@ -5,9 +5,7 @@ The second course, The DITA concept topic type, uses hands-on practice to introd
 Here are the plans for additional courses. If you would like to contribute to one of these courses, please add your name.
 
 # Authoring in DITA
-The DITA concept topic type is the first in a series of authoring courses. Next will be a course on authoring tasks, followed by a course on authoring references and glossaries.
-
-Scriptorium is working on these next two courses now. Stay tuned for new developments!
+Two courses are now available covering concept and task topics. The course on glossary and reference topics is under development by Scriptorium.
 
 # Publishing DITA content
 How to go from DITA to PDF, HTML, and more. Reltables and book maps.
@@ -26,5 +24,4 @@ DITA learning specialization, how to create learning content and assessments
 
 # Localization
 Best practices and strategies for DITA localization.
-
 
