@@ -18,6 +18,7 @@ easyDITA will contribute the foundation for the keys section.
 # What's new in DITA 1.3
 * Troubleshooting
 * XML Mention
+
 In progress: Keith Schengili-Roberts of IXIASOFT is working on this. More to come over time.
 
 # Learning content in DITA
