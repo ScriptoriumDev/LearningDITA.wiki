@@ -8,10 +8,10 @@ Here are the plans for additional courses. If you would like to contribute to on
 Two courses are now available covering concept and task topics. The course on glossary and reference topics is under development by Scriptorium.
 
 # Publishing DITA content
-How to go from DITA to PDF, HTML, and more. Reltables and book maps.
+How to go from DITA to PDF, HTML, and more. Maps, book maps, and reltables.
 
 # Reuse
-Conditional content, conrefs, keys, and maps. Authoring for reuse.
+Conditional content, conrefs, keys, and more with maps. Authoring for reuse.
 
 easyDITA will contribute the foundation for the keys section.
 
