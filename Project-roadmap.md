@@ -1,14 +1,18 @@
 The first course, Introduction to DITA, is intended for people who have no previous knowledge of DITA.
 
-The second course, The DITA concept topic type, uses hands-on practice to introduce elements and help people start authoring concept topics. The Introduction to DITA course is a prerequisite for this course.
+The second course is the first in a series on DITA authoring, which includes:
+* The DITA concept topic type
+* The DITA task topic type
+* The DITA reference and glossary topic types
+These courses use hands-on practice to introduce elements and help people start authoring in DITA. The Introduction to DITA course is a prerequisite for these courses.
 
 Here are the plans for additional courses. If you would like to contribute to one of these courses, please add your name.
 
-# Authoring in DITA
-Two courses are now available covering concept and task topics. The course on glossary and reference topics is under development by Scriptorium.
+# Relationships between DITA topics
+Maps, book maps, and reltables. This course is under development by Scriptorium.
 
 # Publishing DITA content
-How to go from DITA to PDF, HTML, and more. Maps, book maps, and reltables.
+How to go from DITA to PDF, HTML, and more. 
 
 # Reuse
 Conditional content, conrefs, keys, and more with maps. Authoring for reuse.
