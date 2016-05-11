@@ -25,6 +25,10 @@ easyDITA will contribute the foundation for the keys section.
 
 In progress: Keith Schengili-Roberts of IXIASOFT is working on this. More to come over time.
 
+# Specialization
+
+# Metadata/subjectScheme
+
 # Learning content in DITA
 DITA learning specialization, how to create learning content and assessments
 
