@@ -19,9 +19,9 @@ How to go from DITA to PDF, HTML, and more.
 # Reuse
 There were more topics in reuse than could be reasonably covered in a single course, so we divided it
 into two courses: 
-*"Introduction to reuse in DITA", which covers writing for reuse, reusing topics and maps, and 
+* "Introduction to reuse in DITA", which covers writing for reuse, reusing topics and maps, and 
 content references (this course is now available).
-*"Advanced topics in DITA reuse", which covers keys, advanced content references, and conditional filtering.
+* "Advanced topics in DITA reuse", which covers keys, advanced content references, and conditional filtering.
 
 easyDITA has contributed the foundation material for these courses. 
 
