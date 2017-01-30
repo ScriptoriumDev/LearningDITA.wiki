@@ -34,3 +34,4 @@ DITA learning specialization, how to create learning content and assessments
 # Localization
 Best practices and strategies for DITA localization.
 
+#Documenting an API/XML schema using DITA
