@@ -16,7 +16,9 @@ These courses use hands-on practice to introduce elements and help people start 
 Here are the plans for additional courses. If you would like to contribute to one of these courses, please add your name.
 
 # Publishing DITA content
-How to go from DITA to PDF, HTML, and more.  
+How to go from DITA to PDF, HTML, and more. 
+
+In progress: Scriptorium is working on this for spring 2017. 
 
 # What's new in DITA 1.3
 * Troubleshooting
@@ -25,6 +27,8 @@ How to go from DITA to PDF, HTML, and more.
 In progress: Keith Schengili-Roberts of IXIASOFT is working on this. More to come over time.
 
 # DITA content management
+
+In progress: Martin Kreutzer of Empolis is working on this. Details to come.
 
 # Specialization
 
