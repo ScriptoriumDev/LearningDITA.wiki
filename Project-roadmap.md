@@ -24,6 +24,8 @@ How to go from DITA to PDF, HTML, and more.
 
 In progress: Keith Schengili-Roberts of IXIASOFT is working on this. More to come over time.
 
+# DITA content management
+
 # Specialization
 
 # Metadata/subjectScheme
